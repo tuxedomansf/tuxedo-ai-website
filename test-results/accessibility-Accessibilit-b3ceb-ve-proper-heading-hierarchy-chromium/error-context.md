@@ -1,0 +1,191 @@
+# Page snapshot
+
+```yaml
+- link "Skip to main content":
+  - /url: "#main-content"
+- link "Skip to navigation":
+  - /url: "#navigation"
+- link "Skip to footer":
+  - /url: "#footer"
+- banner:
+  - link "Tuxedo AI - Home":
+    - /url: /
+    - text: Tuxedo AI
+  - navigation "Main navigation":
+    - link "Home":
+      - /url: /
+    - link "Solutions":
+      - /url: /solutions
+    - link "About":
+      - /url: /about
+    - link "Contact":
+      - /url: /contact
+  - link "Get started with Tuxedo AI":
+    - /url: /contact
+    - text: Get Started
+  - button "Toggle menu"
+- main:
+  - region "Hero section":
+    - heading "Transform Your Business with AI Solutions" [level=1]
+    - paragraph: Unlock the power of artificial intelligence to drive growth, optimize operations, and make data-driven decisions with our cutting-edge AI consulting services.
+    - link "Get started with Tuxedo AI solutions":
+      - /url: /contact
+      - text: Get Started
+    - link "Explore our AI solutions":
+      - /url: /solutions
+      - text: Explore Solutions
+    - img "Modern office environment showcasing AI technology and business analytics dashboards"
+    - paragraph: 35% Reduction
+    - paragraph: in Default Rates
+    - paragraph: 45% Decrease
+    - paragraph: in Customer Churn
+  - region "Our AI Solutions":
+    - heading "Our AI Solutions" [level=2]
+    - paragraph: Cutting-edge artificial intelligence solutions designed to solve real business challenges and drive measurable results.
+    - heading "Finance Scoring" [level=3]
+    - paragraph: AI-powered credit scoring that reduces defaults by 35% while approving 25% more qualified borrowers.
+    - link "Learn more about Finance Scoring":
+      - /url: /solutions?category=Finance
+      - text: Learn more
+    - heading "Upselling & Cross-selling" [level=3]
+    - paragraph: Intelligent recommendation engines that increase average order value by 40% through personalized suggestions.
+    - link "Learn more about Upselling & Cross-selling":
+      - /url: /solutions?category=Sales
+      - text: Learn more
+    - heading "Churn Prediction" [level=3]
+    - paragraph: Predictive models that identify at-risk customers weeks before they churn, reducing churn rates by 45%.
+    - link "Learn more about Churn Prediction":
+      - /url: /solutions?category=Retention
+      - text: Learn more
+    - heading "Fraud Detection" [level=3]
+    - paragraph: Real-time fraud detection that reduces false positives by 70% while catching sophisticated fraud patterns.
+    - link "Learn more about Fraud Detection":
+      - /url: /solutions?category=Security
+      - text: Learn more
+    - heading "Dynamic Pricing" [level=3]
+    - paragraph: AI-driven pricing optimization that increases revenue by 15-25% through real-time market analysis.
+    - link "Learn more about Dynamic Pricing":
+      - /url: /solutions?category=Pricing
+      - text: Learn more
+    - heading "Customer Lifetime Value" [level=3]
+    - paragraph: Predictive CLV models that improve marketing ROI by 40% through targeted customer acquisition.
+    - link "Learn more about Customer Lifetime Value":
+      - /url: /solutions?category=Analytics
+      - text: Learn more
+  - heading "Success Stories" [level=2]
+  - paragraph: See how our AI solutions have transformed businesses across industries with measurable, impactful results.
+  - img "Reducing Loan Defaults by 35% for Regional Bank"
+  - text: Banking
+  - heading "Reducing Loan Defaults by 35% for Regional Bank" [level=3]
+  - paragraph: MidWest Financial was experiencing higher-than-industry-average default rates on personal loans, leading to significant ...
+  - heading "Key Results:" [level=4]
+  - list:
+    - listitem: ✓35% reduction in loan defaults within 6 months
+    - listitem: ✓25% increase in loan approvals for qualified borrowers
+  - link "Read full case study":
+    - /url: /case-studies/reducing-loan-defaults
+  - img "Boosting E-commerce Revenue by 40% with Intelligent Recommendations"
+  - text: E-commerce
+  - heading "Boosting E-commerce Revenue by 40% with Intelligent Recommendations" [level=3]
+  - paragraph: StyleHaven, an online fashion retailer, was struggling with low average order values and poor conversion rates on produc...
+  - heading "Key Results:" [level=4]
+  - list:
+    - listitem: ✓40% increase in average order value
+    - listitem: ✓60% improvement in recommendation click-through rates
+  - link "Read full case study":
+    - /url: /case-studies/ecommerce-revenue-boost
+  - img "Reducing Customer Churn by 45% for SaaS Company"
+  - text: SaaS
+  - heading "Reducing Customer Churn by 45% for SaaS Company" [level=3]
+  - paragraph: CloudWorks was experiencing high customer churn rates, with many customers canceling subscriptions without warning signs...
+  - heading "Key Results:" [level=4]
+  - list:
+    - listitem: ✓45% reduction in customer churn within 3 months
+    - listitem: ✓Early warning of potential churn 3-4 weeks in advance
+  - link "Read full case study":
+    - /url: /case-studies/reducing-saas-churn
+  - link "View all case studies":
+    - /url: /case-studies
+  - heading "What Our Clients Say" [level=2]
+  - paragraph: Hear from businesses that have transformed their operations with our AI solutions.
+  - paragraph: "\"Tuxedo AI transformed our credit scoring process. We've seen a 35% reduction in defaults while approving 25% more qualified borrowers. The ROI was evident within the first quarter.\""
+  - heading "Sarah Johnson" [level=4]
+  - paragraph: Chief Technology Officer, TechCorp Financial
+  - img "TechCorp Financial"
+  - button "Go to testimonial 1"
+  - button "Go to testimonial 2"
+  - button "Go to testimonial 3"
+  - button "Previous testimonial"
+  - button "Next testimonial"
+  - paragraph: Trusted by leading companies
+  - img "TechCorp Financial"
+  - img "RetailMax"
+  - img "CloudSoft Solutions"
+- contentinfo:
+  - text: Tuxedo AI
+  - paragraph: Empowering businesses with cutting-edge AI solutions for finance, customer engagement, and fraud prevention. Transform your data into actionable insights.
+  - link "hello@tuxedoai.com":
+    - /url: mailto:hello@tuxedoai.com
+  - link "+1 (555) 123-4567":
+    - /url: tel:+15551234567
+  - text: San Francisco, CA
+  - heading "Company" [level=3]
+  - navigation "Company links":
+    - list:
+      - listitem:
+        - link "About Us":
+          - /url: /about
+      - listitem:
+        - link "Solutions":
+          - /url: /solutions
+      - listitem:
+        - link "Case Studies":
+          - /url: /case-studies
+      - listitem:
+        - link "Contact":
+          - /url: /contact
+  - heading "Solutions" [level=3]
+  - navigation "Solutions links":
+    - list:
+      - listitem:
+        - link "Finance Scoring":
+          - /url: /solutions#finance-scoring
+      - listitem:
+        - link "Upselling & Cross-selling":
+          - /url: /solutions#upselling
+      - listitem:
+        - link "Churn Prediction":
+          - /url: /solutions#churn-prediction
+      - listitem:
+        - link "Fraud Detection":
+          - /url: /solutions#fraud-detection
+  - heading "Resources" [level=3]
+  - navigation "Resources links":
+    - list:
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+      - listitem:
+        - link "Documentation":
+          - /url: /docs
+      - listitem:
+        - link "Privacy Policy":
+          - /url: /privacy
+      - listitem:
+        - link "Terms of Service":
+          - /url: /terms
+  - heading "Stay Updated" [level=3]
+  - paragraph: Get the latest AI insights and updates delivered to your inbox.
+  - form "Newsletter signup":
+    - text: Email address
+    - textbox "Email address"
+    - button "Subscribe to newsletter": Subscribe
+  - paragraph: © 2025 Tuxedo AI. All rights reserved.
+  - navigation "Social media links":
+    - link "Follow us on LinkedIn":
+      - /url: "#"
+    - link "Follow us on Twitter":
+      - /url: "#"
+    - link "Follow us on GitHub":
+      - /url: "#"
+```
